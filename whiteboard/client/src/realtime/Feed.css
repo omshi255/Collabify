@@ -1,0 +1,101 @@
+.feed-main {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  width: 80%;
+  margin: 40px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.feed-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.feed-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.feed-btn {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.feed-btn:hover {
+  background: linear-gradient(135deg, #4338ca, #4f46e5);
+  transform: translateY(-2px);
+}
+
+.feed-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.feed-input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.3);
+}
+
+.feed-typing {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.feed-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.feed-item {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+  color: #374151;
+}
+
+.feed-time {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.feed-type {
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.feed-type.activity {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.feed-type.presence-join {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.feed-type.presence-leave {
+  background: #fee2e2;
+  color: #b91c1c;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "b8allcode",
+  "version": "1.0.0",
+  "description": "Runs all projects concurrently",
+  "main": "index.js",
+  "scripts": {
+    "devfin": "concurrently \"npm run dev --prefix ./b8sess2/backend\" \"npm run dev --prefix ./b8sess2/frontend\" \"npm run dev --prefix ./Batch8/week1/Backend\" \"npm run dev --prefix ./Batch8/week1/frontend\" \"npm run dev --prefix ./whiteboard/client\" \"npm run dev --prefix ./whiteboard/server\""
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

@@ -1,0 +1,60 @@
+/* App.css */
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  /* border: 2px solid #ff0000; */
+  width: 100vw; /* Changed from max-width to width to make it full screen */
+  margin: 0; /* Removed auto margin to ensure it hugs the edges */
+  padding: 0; /* Removed padding to allow content to span the full width */
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 15px 25px;
+  border-radius: 0; /* Removed border-radius for a more seamless look */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  width: 100vw; /* Ensure navbar spans the full width */
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #555;
+  font-weight: 600;
+  font-size: 1.1em;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: #007bff;
+  transform: translateY(-2px);
+}
+
+.welcome-message {
+  text-align: center;
+  color: #666;
+  padding: 50px;
+  /* background-color: #ffffff; */
+  /* border-radius: 8px; */
+  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+  margin: 20px;
+  margin-bottom: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}

@@ -1,0 +1,92 @@
+/* Login.css */
+
+.auth-form {
+  max-width: 400px;
+  width: 90%;
+  margin: 5vh auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+ margin-top: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.auth-form:hover {
+  transform: translateY(-4px);
+}
+
+.auth-form h2 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+  text-decoration: underline;
+}
+
+.auth-form input {
+  padding: 0.9rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.8rem;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+.auth-form button {
+  padding: 0.9rem;
+  background: #1e3c72;
+  border: none;
+  border-radius: 0.8rem;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.auth-form button:hover {
+  background: #1e3c72;
+  transform: scale(1.02);
+}
+
+.auth-form p {
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.auth-form p a {
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.auth-form p a:hover {
+  color: #023e8a;
+}
+
+/* ✅ Mobile Responsive */
+@media (max-width: 600px) {
+  .auth-form {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .auth-form h2 {
+    font-size: 1.5rem;
+  }
+
+  .auth-form input,
+  .auth-form button {
+    font-size: 0.95rem;
+  }
+}

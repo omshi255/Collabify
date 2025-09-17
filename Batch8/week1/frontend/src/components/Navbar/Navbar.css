@@ -1,0 +1,126 @@
+/* authNavbar.css */
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Fixed top navbar */
+.auth-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.5rem;
+  background-color: #f5f7fa;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  font-family: Arial, sans-serif;
+  flex-wrap: wrap; /* ✅ prevent overflow */
+}
+
+/* Logo */
+.auth-navbar-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1e3c72;
+  font-family: "Pacifico", cursive;
+  white-space: nowrap; /* ✅ logo text won't break */
+}
+.auth-navbar-links {
+  text-decoration: none;
+  color: #1e3c72;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.auth-navbar-link {
+  text-decoration: none;
+  color: inherit;
+  border-bottom: 2px solid #1e3b7200;
+}
+.auth-navbar-link:hover {
+  border-bottom: 2px solid #1e3c72;
+  color: #1e3c72;
+  border-radius: 4px;
+}
+/* Buttons container */
+.auth-navbar-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap; /* ✅ buttons wrap on small screens */
+  justify-content: flex-end;
+}
+
+/* Buttons */
+.auth-navbar-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #d1d9e6;
+  color: #1e3c72;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* ✅ prevent text overflow */
+}
+
+.auth-navbar-btn:hover {
+  background: #1e3c72;
+  color: #fff;
+}
+
+.auth-navbar-btn.active {
+  background: #1e3c72;
+  color: #fff;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+  .auth-navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.8rem 1rem;
+  }
+
+  .auth-navbar-logo {
+    margin-bottom: 0.5rem;
+  }
+
+  .auth-navbar-buttons {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0.5rem;
+  }
+
+  .auth-navbar-btn {
+    flex: 1;
+    text-align: center;
+    font-size: 0.95rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .auth-navbar-buttons {
+    flex-direction: column; /* ✅ stack vertically */
+    width: 100%;
+  }
+
+  .auth-navbar-btn {
+    width: 100%; /* ✅ full width buttons */
+    margin: 0;
+  }
+}
+
+/* Add spacing below navbar so form is not hidden */
+.authpage-container {
+  padding-top: 70px; /* height of navbar */
+}

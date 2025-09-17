@@ -1,0 +1,116 @@
+/* Container for all ideas */
+.idea-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title of the page */
+.idea-title {
+  text-align: center;
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 30px;
+  text-decoration: underline;
+}
+
+/* Message when no ideas are found */
+.no-ideas {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+
+/* Card for each idea */
+.idea-card {
+  background-color: #fefefe;
+  border-left: 5px solid #4caf50;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Sections inside the card */
+.idea-section {
+  margin-bottom: 15px;
+}
+
+/* Section titles (Prompt, Response, Category) */
+.idea-section strong {
+  display: block;
+  font-weight: 700;
+  color: #1a1a1a;
+  font-size: 1.05rem;
+  margin-bottom: 5px;
+}
+
+/* AI Response Text Styling */
+.idea-text {
+  line-height: 1.7;
+  font-size: 1rem;
+  color: #333;
+  margin-top: 5px;
+}
+
+/* Bold text styling for **bold** */
+.idea-text strong {
+  display: block;
+  font-weight: 700;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  margin: 12px 0 6px;
+}
+
+/* Italic text styling for *italic* */
+.idea-text em {
+  font-style: italic;
+  color: #555;
+}
+
+/* Inline code `code` */
+.idea-text code {
+  background-color: #f5f5f5;
+  color: #d6336c;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95rem;
+}
+
+/* Code blocks ```javascript ... ``` */
+.idea-text pre {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: "Courier New", Courier, monospace;
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+
+/* Unordered and ordered lists */
+.idea-text ul,
+.idea-text ol {
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+/* List items spacing */
+.idea-text li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+/* Category styling */
+.idea-category {
+  display: inline-block;
+  margin-top: 5px;
+  background-color: #4caf50;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
